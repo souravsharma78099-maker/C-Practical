@@ -1,0 +1,10 @@
+//122. Find sum of array elements
+
+#include <stdio.h>
+int main(void) {
+    int a[5], i, sum = 0;
+    for (i = 0; i < 5; i++) scanf("%d", &a[i]);
+    for (i = 0; i < 5; i++) sum += a[i];
+    printf("Sum = %d", sum);
+    return 0;
+}
