@@ -1,0 +1,15 @@
+// 27. AREA OF CIRCLE
+#include <stdio.h>
+
+int main(void)
+{
+    const float PI = 3.14159f;
+    float radius, area;
+
+    printf("Enter radius: ");
+    scanf("%f", &radius);
+
+    area = PI * radius * radius;
+    printf("Area of circle = %.2f\n", area);
+    return 0;
+}
